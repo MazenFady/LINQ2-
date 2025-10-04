@@ -29,7 +29,6 @@ namespace LINQ
 
             #endregion
 
-
             #region LINQ - Aggregate Operators
 
             #region 1. Uses Count to get the number of odd numbers in the array
